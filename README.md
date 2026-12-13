@@ -9,6 +9,7 @@ I am working on:
 * an NSMBDS ROM hack (Unique SMBDS),
 * a Mario-like platformer game: [Super Hydric Guy](https://github.com/Ewolyou/super-hydric-guy)
 * An OS: [Hydric OS](https://github.com/Ewolyou/HydricOS),
+* other random stuff
 
 https://www.youtube.com/@ewolyou
 
