@@ -3,12 +3,12 @@
 I use Linux and code in C
 
 I was working on (paused):
-* [Hydric OS](https://github.com/Ewolyou/HydricOS),
 * package manager: [HPINS](https://github.com/Ewolyou/hpins)
 
 I am working on:
 * an NSMBDS ROM hack (Unique SMBDS),
 * a Mario-like platformer game: [Super Hydric Guy](https://github.com/Ewolyou/super-hydric-guy)
+* An OS: [Hydric OS](https://github.com/Ewolyou/HydricOS),
 
 https://www.youtube.com/@ewolyou
 
